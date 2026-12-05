@@ -1,0 +1,9 @@
+server:
+  port: ${SERVER_PORT:8084}
+spring:
+  application:
+    name: trip-war-room-api
+  jackson:
+    default-property-inclusion: non_null
+app:
+  token-secret: ${APP_TOKEN_SECRET:local-development-only-secret-change-before-use}
